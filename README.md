@@ -1,3 +1,7 @@
+> **Backup/clone of [MarshMeadow/My-Python-Codes](https://github.com/MarshMeadow/My-Python-Codes)** — mirrored copy for archival; development happens on the original repo.
+
+---
+
 ````md id="calc01"
 # 📦 CODES
 
